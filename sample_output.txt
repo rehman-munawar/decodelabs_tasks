@@ -1,0 +1,48 @@
+AI Recommendation Logic Project
+--------------------------------
+This system recommends learning topics based on your interests.
+
+Available interest examples:
+advanced, ai, analysis, aws, beginner, cloud, coding, css, cybersecurity, data, database, deep learning, deployment, frontend, html, interactive, javascript, language, logic, machine learning, network, neural networks, nlp, pandas, prediction, privacy, programming, python, query, security, server, sql, statistics, tables, text, web
+
+Enter your interests separated by commas: python, ai, data
+
+Your Preferences:
+ai, data, python
+
+Recommended Items:
+
+1. Machine Learning Introduction
+   Category: Artificial Intelligence
+   Level: Beginner
+   Duration: Medium
+   Similarity Score: 33.33%
+   Matched Interests: ai, data
+
+2. Deep Learning with Neural Networks
+   Category: Artificial Intelligence
+   Level: Advanced
+   Duration: Long
+   Similarity Score: 33.33%
+   Matched Interests: ai, python
+
+3. Data Analysis with Pandas
+   Category: Data Science
+   Level: Intermediate
+   Duration: Medium
+   Similarity Score: 33.33%
+   Matched Interests: data, python
+
+4. Python Basics for Beginners
+   Category: Programming
+   Level: Beginner
+   Duration: Short
+   Similarity Score: 14.29%
+   Matched Interests: python
+
+5. Database Design with SQL
+   Category: Database
+   Level: Beginner
+   Duration: Short
+   Similarity Score: 14.29%
+   Matched Interests: data

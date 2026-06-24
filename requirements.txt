@@ -1,0 +1,2 @@
+# No external packages are required.
+# This project runs with Python 3.10 or newer.
