@@ -1,0 +1,11 @@
+RuleBot: Hello! I am a rule-based chatbot. Type 'help' for options or 'bye' to exit.
+You: HELLO
+RuleBot: Hi there! How can I help you today?
+You: what is your name
+RuleBot: I am RuleBot, a simple rule-based AI chatbot.
+You: AI
+RuleBot: Artificial Intelligence is the ability of machines to simulate intelligent behavior.
+You: unknown question
+RuleBot: Sorry, I do not understand that yet. Try typing 'help'.
+You: bye
+RuleBot: Goodbye! Thanks for chatting.
