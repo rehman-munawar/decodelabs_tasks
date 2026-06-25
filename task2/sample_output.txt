@@ -1,0 +1,22 @@
+Dataset Summary
+---------------
+Total records: 20
+Pass records: 12
+Fail records: 8
+
+Training and Testing Split
+--------------------------
+Training records: 15
+Testing records: 5
+
+Model Result
+------------
+Algorithm: K-Nearest Neighbors
+Accuracy: 100.0%
+
+New Student Prediction
+----------------------
+Study Hours: 5
+Attendance: 82
+Assignment Score: 75
+Predicted Result: Pass
